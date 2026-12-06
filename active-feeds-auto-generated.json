@@ -853,6 +853,17 @@
       ]
     },
     {
+      "publication_name": "Folha de S.Paulo",
+      "publication_website_uri": "https://www.folha.uol.com.br/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
+          "language_code": "pt",
+          "language_name": "Portuguese"
+        }
+      ]
+    },
+    {
       "publication_name": "O Globo",
       "publication_website_uri": "https://oglobo.globo.com/",
       "publication_rss_feed_uris": [
