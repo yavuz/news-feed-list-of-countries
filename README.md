@@ -949,6 +949,7 @@ Visit **[VeriNokta](https://verinokta.com)** — Türkiye Açık Veri, Enflasyon
 
 - ✅ [Jamaica Gleaner](http://jamaica-gleaner.com/) - [Feed](http://jamaica-gleaner.com/feed/rss.xml) - English
 - ✅ [The Jamaica Star](http://jamaica-star.com/) - [Feed](http://jamaica-star.com/feed/news.xml) - English
+- ✅ [Jamaica Homes News](https://news.jamaica-homes.com/) - [Feed](https://news.jamaica-homes.com/feed/) - English
 
 ## Japan
 
@@ -1842,8 +1843,8 @@ Visit **[VeriNokta](https://verinokta.com)** — Türkiye Açık Veri, Enflasyon
 
 ```
 Countries with valid feeds: 140
-Total publications parsed: 1203
-Valid feeds (✅): 980
+Total publications parsed: 1204
+Valid feeds (✅): 981
 Invalid/Outdated feeds (❌): 223
 Success rate: 81.5%
 ```

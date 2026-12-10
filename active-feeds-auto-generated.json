@@ -4861,6 +4861,17 @@
           "language_name": "English"
         }
       ]
+    },
+    {
+      "publication_name": "Jamaica Homes News",
+      "publication_website_uri": "https://news.jamaica-homes.com/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://news.jamaica-homes.com/feed/",
+          "language_code": "en",
+          "language_name": "English"
+        }
+      ]
     }
   ],
   "JPN": [
