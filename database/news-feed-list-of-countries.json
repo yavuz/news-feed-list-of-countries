@@ -6842,6 +6842,32 @@
           "uri": "https://www.divyabhaskar.co.in/rss-feed/1037/"
         }
       ]
+    },
+    {
+      "publication_name": "Dalimss News",
+      "publication_website_uri": "https://dalimss.news/",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://dalimss.news/feed.xml",
+          "category": "All"
+        },
+        {
+          "uri": "https://dalimss.news/varanasi/feed.xml",
+          "category": "Varanasi"
+        },
+        {
+          "uri": "https://dalimss.news/gurugram/feed.xml",
+          "category": "Gurugram"
+        },
+        {
+          "uri": "https://dalimss.news/hindi/feed.xml",
+          "category": "Hindi"
+        },
+        {
+          "uri": "https://dalimss.news/technology/feed.xml",
+          "category": "Technology"
+        }
+      ]
     }
   ],
   "IRL": [
