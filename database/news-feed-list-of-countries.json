@@ -10170,6 +10170,16 @@
           "uri": "http://www.aktifhaber.com/rss/"
         }
       ]
+    },
+    {
+      "publication_name": "Turkish Sourcing News",
+      "publication_website_uri": "https://turkishsourcing.com",
+      "publication_rss_feed_uris": [
+        {
+          "uri": "https://turkishsourcing.com/news-feed.xml",
+          "category": "Business & Trade (English)"
+        }
+      ]
     }
   ],
   "UGA": [
